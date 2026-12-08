@@ -1,0 +1,28 @@
+Quantitative Analytics Toolkit
+
+An open-source Python toolkit for reproducible quantitative analysis, data validation, statistical modeling, and portfolio optimization.
+
+Project Goals
+
+- Data integrity and automated validation
+- Statistical analysis and calibration
+- Portfolio exposure and concentration auditing
+- Constrained optimization
+- Reproducible analytical workflows
+- Automated quality gates and regression testing
+
+Development Status
+
+Early-stage development. This project aims to make reusable analytical infrastructure accessible to independent developers, researchers, and quantitative analysts.
+
+Roadmap
+
+- CSV validation and reconciliation engine
+- Portfolio exposure analyzer
+- Statistical calibration utilities
+- Machine-readable quality gate registry
+- Automated tests and documentation
+
+Maintainer
+
+William Noonan — independent developer and quantitative analytics practitioner.
